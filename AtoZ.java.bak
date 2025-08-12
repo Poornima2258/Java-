@@ -1,0 +1,9 @@
+class AtoZ
+{
+	public static void main(String[] args)
+	{
+		char data='a';
+		while(data<='z')
+			System.out.print(data++ +" ");
+	}
+}
